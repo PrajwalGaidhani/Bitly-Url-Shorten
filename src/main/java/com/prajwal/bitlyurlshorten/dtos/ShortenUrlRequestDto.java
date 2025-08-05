@@ -1,4 +1,4 @@
-package com.prajwal.bitlyurlshorten.dto;
+package com.prajwal.bitlyurlshorten.dtos;
 
 import lombok.Data;
 

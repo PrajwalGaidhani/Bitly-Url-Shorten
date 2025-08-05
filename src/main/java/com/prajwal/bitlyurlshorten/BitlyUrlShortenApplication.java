@@ -6,8 +6,8 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 @SpringBootApplication
 public class BitlyUrlShortenApplication {
 
-	public static void main(String[] args) {
-		SpringApplication.run(BitlyUrlShortenApplication.class, args);
-	}
+    public static void main(String[] args) {
+        SpringApplication.run(BitlyUrlShortenApplication.class, args);
+    }
 
 }
